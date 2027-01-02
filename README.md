@@ -113,8 +113,8 @@ I'm a **Full Stack Developer** and **BSIT student** from the Philippines. I turn
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-salesp07.vercel.app/api?username=iamaoii&amp;count_private=true&amp;show_icons=true&amp;rank_icon=github&amp;border_radius=10&amp;card_width=490&amp;hide=stars,issues&amp;include_all_commits=true&amp;line_height=37&amp;theme=react" />
-    <img width="49%" align="top" src="https://github-readme-stats-salesp07.vercel.app/api?username=iamaoii&amp;count_private=true&amp;show_icons=true&amp;rank_icon=github&amp;border_radius=10&amp;card_width=490&amp;hide=stars,issues&amp;include_all_commits=true&amp;line_height=37&amp;theme=default" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-salesp07.vercel.app/api?username=iamaoii&amp;count_private=true&amp;show_icons=true&amp;rank_icon=github&amp;border_radius=10&amp;card_width=490&amp;hide=stars%2Cissues&amp;include_all_commits=true&amp;line_height=37&amp;theme=react" />
+    <img width="49%" align="top" src="https://github-readme-stats-salesp07.vercel.app/api?username=iamaoii&amp;count_private=true&amp;show_icons=true&amp;rank_icon=github&amp;border_radius=10&amp;card_width=490&amp;hide=stars%2Cissues&amp;include_all_commits=true&amp;line_height=37&amp;theme=default" alt="GitHub stats" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-salesp07.vercel.app/?user=iamaoii&amp;count_private=true&amp;border_radius=10&amp;theme=react" />
