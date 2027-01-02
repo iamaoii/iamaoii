@@ -118,6 +118,6 @@ I'm a **Full Stack Developer** and **BSIT student** from the Philippines. I turn
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-salesp07.vercel.app/?user=iamaoii&amp;count_private=true&amp;border_radius=10&amp;theme=react" />
-    <img width="49%" align="top" src="https://github-readme-streak-stats-salesp07.vercel.app/?user=iamaoii&amp;count_private=true&amp;border_radius=10&amp;theme=default" alt="GitHub streak" />
+    <img width="49%" align="top" src="https://github-readme-streak-stats-salesp07.vercel.app/?user=iamaoii&amp;count_private=true&amp;border_radius=10&amp;theme=default&amp;ring=2f80ed&amp;fire=2f80ed&amp;currStreakLabel=2f80ed" alt="GitHub streak" />
   </picture>
 </p>
