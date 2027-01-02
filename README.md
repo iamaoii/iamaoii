@@ -10,10 +10,10 @@
 </h1>
 
 <p align="center">
-  <a href="https://www.ajsadullo.dev"><img src="https://img.shields.io/badge/Portfolio-18181B?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" width="102" alt="Portfolio" /></a>
-  <a href="mailto:ajsadullo1@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white" width="83" alt="Gmail" /></a>
-  <a href="https://www.linkedin.com/in/ajsadullo/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIgOGg0LjV2MTRIMnpNNC4yIDEuN2EyLjUgMi41IDAgMSAxIDAgNSAyLjUgMi41IDAgMCAxIDAtNXpNOSA4aDQuM3YyYy44LTEuNCAyLjMtMi4zIDQuMy0yLjMgNCAwIDQuOSAyLjUgNC45IDZWMjJIMTh2LTcuM2MwLTEuNy0uMy0zLjItMi4yLTMuMnMtMi4zIDEuNTAwLTIuMyAzLjFWMjJIOXoiLz48L3N2Zz4%3D&amp;logoColor=white" width="105" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=iamaoii&amp;label=Profile%20Views&amp;color=ff5a1f&amp;style=flat-square" width="156" alt="Profile views" />
+  <a href="https://www.ajsadullo.dev"><img src="https://img.shields.io/badge/Portfolio-18181B?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" width="88" alt="Portfolio" /></a>
+  <a href="mailto:ajsadullo1@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white" width="71" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/ajsadullo/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIgOGg0LjV2MTRIMnpNNC4yIDEuN2EyLjUgMi41IDAgMSAxIDAgNSAyLjUgMi41IDAgMCAxIDAtNXpNOSA4aDQuM3YyYy44LTEuNCAyLjMtMi4zIDQuMy0yLjMgNCAwIDQuOSAyLjUgNC45IDZWMjJIMTh2LTcuM2MwLTEuNy0uMy0zLjItMi4yLTMuMnMtMi4zIDEuNTAwLTIuMyAzLjFWMjJIOXoiLz48L3N2Zz4%3D&amp;logoColor=white" width="90" alt="LinkedIn" /></a>
+  <img src="https://komarev.com/ghpvc/?username=iamaoii&amp;label=Profile%20Views&amp;color=ff5a1f&amp;style=flat-square" width="133" alt="Profile views" />
 </p>
 
 I'm a **Full Stack Developer** and **BSIT student** from the Philippines. I turn ideas into real, working products, focusing on solving real-world problems and delivering solutions people can actually use.
